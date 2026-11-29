@@ -102,7 +102,7 @@
     "Punchline": "台服 API 13 模組載入與管理工具",
     "Description": "台服 API 13 繁中相容版（本機建置）。加入受支援 V4 模組的單檔儲存、原始中繼資料保留及首次寫入備份。含未支援條件選項的模組維持唯讀。",
     "InternalName": "Penumbra",
-    "AssemblyVersion": "1.5.1.29",
+    "AssemblyVersion": "1.5.1.30",
     "RepoUrl": "https://github.com/wenwen-ff14/Penumbra-TW",
     "ApplicableVersion": "any",
     "Tags": [
@@ -113,13 +113,13 @@
     "LoadRequiredState": 2,
     "LoadSync": true,
     "IconUrl": "https://raw.githubusercontent.com/xivdev/Penumbra/master/images/icon.png",
-    "Changelog": "支援 WenwenDalamudPlugins 統一插件庫；保留原來源與 V4 唯讀保護。",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/wenwen-ff14/Penumbra-TW/main/packages/Penumbra-1.5.1.29.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/wenwen-ff14/Penumbra-TW/main/packages/Penumbra-1.5.1.29.zip",
-    "DownloadLinkTesting": "https://raw.githubusercontent.com/wenwen-ff14/Penumbra-TW/main/packages/Penumbra-1.5.1.29.zip",
-    "TestingAssemblyVersion": "1.5.1.29",
+    "Changelog": "補上裝備分類 23（身體、佔用腿部），修正台服新增拉姆札外衣導致的裝備資料問題；同步 cycleapple 上游修正。",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/wenwen-ff14/Penumbra-TW/main/packages/Penumbra-1.5.1.30.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/wenwen-ff14/Penumbra-TW/main/packages/Penumbra-1.5.1.30.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/wenwen-ff14/Penumbra-TW/main/packages/Penumbra-1.5.1.30.zip",
+    "TestingAssemblyVersion": "1.5.1.30",
     "TestingDalamudApiLevel": 13,
-    "LastUpdate": 1793823538
+    "LastUpdate": 1795938790
   },
   {
     "Author": "TreasureKeeper contributors",
